@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large data files and local exports
+*.csv
+*.parquet
+!data_samples/*.csv
+
+# Virtual Environments and IDE settings
+.venv/
+.vscode/
+.idea/
